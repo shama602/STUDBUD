@@ -1,0 +1,24 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+*.iml
+gemini.env.json
+functions/node_modules/
+functions/.env*
+gemini.env.json
+
+# IDE
+.idea/
+.vscode/
+
+# Firebase / secrets — never commit these
+lib/firebase_options.dart
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+**/gemini_api_key.txt
+.env

@@ -1,0 +1,34 @@
+name: studbud
+description: "StudBud - Real-Time Adaptive Learning System Using AI-Based Engagement Detection and Personalized Study Planning"
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+# NOTE: Dependencies are intentionally NOT pinned here.
+# Follow README.md step 6 and run `flutter pub add <package>` for each one —
+# that resolves and writes the correct, mutually-compatible current versions
+# for you. Hand-typing versions here is a common source of "pub get" failures
+# for first-time Flutter setups.
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  firebase_core: ^4.15.0
+  firebase_auth: ^6.7.0
+  cloud_firestore: ^6.10.0
+  camera: ^0.12.1
+  face_detection_tflite: ^6.10.0
+  http: ^1.6.0
+  cloud_functions: ^6.5.0
+  web: ^1.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
